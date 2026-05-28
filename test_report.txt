@@ -1,0 +1,10 @@
+Trước khi sửa:
+PS D:\Baithuchanh5> node cart_rescue.js
+1. Giỏ hàng gốc TRƯỚC khi xem trước: {"userId":"U123","totalPrice":1500,"items":["Laptop","Chuột không dây"],"metadata":{"isLocked":false}}
+2. Giỏ hàng xem trước (Hiển thị cho khách): {"userId":"U123","totalPrice":1300,"items":["Laptop","Chuột không dây","Bàn di chuột"],"metadata":{"isLocked":true}}
+3. Giỏ hàng gốc SAU khi xem trước (BỊ LỖI!): {"userId":"U123","totalPrice":1300,"items":["Laptop","Chuột không dây","Bàn di chuột"],"metadata":{"isLocked":true}}
+Sau khi sửa:
+PS D:\Baithuchanh5> node cart_rescue.js
+1. Giỏ hàng gốc TRƯỚC khi xem trước: {"userId":"U123","totalPrice":1500,"items":["Laptop","Chuột không dây"],"metadata":{"isLocked":false}}
+2. Giỏ hàng xem trước (Hiển thị cho khách): {"userId":"U123","totalPrice":1300,"items":["Laptop","Chuột không dây","Bàn di chuột"],"metadata":{"isLocked":true}}
+3. Giỏ hàng gốc SAU khi xem trước : {"userId":"U123","totalPrice":1500,"items":["Laptop","Chuột không dây"],"metadata":{"isLocked":false}}
